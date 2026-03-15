@@ -1,0 +1,2 @@
+C:\Users\morit\Documents\GitHub\VR_Wheelchair\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\morit\Documents\GitHub\VR_Wheelchair\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
